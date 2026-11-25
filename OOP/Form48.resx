@@ -1,0 +1,223 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="RichTextBox1.Text" xml:space="preserve">
+    <value>The ColorDialog control class represents a common dialog box that displays available colors along with controls that enable the user to define custom colors. It lets the user select a color.
+
+The main property of the ColorDialog control is Color, which returns a Color object.
+
+Properties of the ColorDialog Control
+
+The following are some of the commonly used properties of the ColorDialog control:
+S.N Property Description
+1. AllowFullOpen
+Gets or sets a value indicating whether the user can use the dialog box to define custom colors.
+2. AnyColor
+Gets or sets a value indicating whether the dialog box displays all available colors in the set of basic colors.
+3. CanRaiseEvents
+Gets a value indicating whether the component can raise an event.
+4. Color
+Gets or sets the color selected by the user.
+5. CustomColors
+Gets or sets the set of custom colors shown in the dialog box.
+6. FullOpen
+Gets or sets a value indicating whether the controls used to create custom colors are visible when the dialog box is opened
+7. ShowHelp
+Gets or sets a value indicating whether a Help button appears in the color dialog box.
+8. SolidColorOnly
+Gets or sets a value indicating whether the dialog box will restrict users to selecting solid colors only.
+
+Methods of the ColorDialog Control
+
+The following are some of the commonly used methods of the ColorDialog control:
+S.N Method Name &amp; Description
+1. Reset
+Resets all options to their default values, the last selected color to black, and the custom colors to their default values.
+2. RunDialog
+When overridden in a derived class, specifies a common dialog box.
+3. ShowDialog
+Runs a common dialog box with a default owner.
+
+Events of the ColorDialog Control
+
+The following are some of the commonly used events of the ColorDialog control:
+S.N Event
+Description
+1. HelpRequest
+Occurs when the user clicks the Help button on a common dialog box.
+</value>
+  </data>
+  <data name="RichTextBox2.Text" xml:space="preserve">
+    <value>It prompts the user to choose a font from among those installed on the local computer and lets the user select the font, font size, and color. It returns the Font and Color objects.
+
+Properties of the FontDialog Control
+
+The following are some of the commonly used properties of the FontDialog control:
+S.N Property Description
+1. AllowSimulations
+Gets or sets a value indicating whether the dialog box allows graphics device interface (GDI) font simulations.
+2. AllowVectorFonts
+Gets or sets a value indicating whether the dialog box allows vector font selections.
+3. AllowVerticalFonts
+Gets or sets a value indicating whether the dialog box displays both vertical and horizontal fonts, or only horizontal fonts.
+4 Color
+Gets or sets the selected font color.
+5 FixedPitchOnly
+Gets or sets a value indicating whether the dialog box allows only the selection of fixed-pitch fonts.
+6 Font
+Gets or sets the selected font.
+7 FontMustExist
+Gets or sets a value indicating whether the dialog box specifies an error condition if the user attempts to select a font or style that does not exist.
+8. MaxSize
+   Gets or sets the maximum point size a user can select.
+9. MinSize
+   Gets or sets the minimum point size a user can select.
+10. ScriptsOnly
+   Gets or sets a value indicating whether the dialog box allows selection of fonts for all non-OEM and Symbol character sets, as well as the ANSI character set.
+11. ShowApply
+   Gets or sets a value indicating whether the dialog box contains an Apply button.
+12. ShowColor
+  Gets or sets a value indicating whether the dialog box displays the color choice.
+ 13. ShowEffects
+  Gets or sets a value indicating whether the dialog box contains controls that allow the user to specify strikethrough, underline, and text color options.
+14. ShowHelp
+   Gets or sets a value indicating whether the dialog box displays a Help button.
+
+Methods of the FontDialog Control
+
+The following are some of the commonly used methods of the FontDialog control:
+S.N Method Name &amp; Description
+1. Reset
+Resets all options to their default values.
+2. RunDialog
+When overridden in a derived class, specifies a common dialog box.
+3. ShowDialog
+Runs a common dialog box with a default owner.
+
+Events of the FontDialog Control
+
+The following are some of the commonly used events of the FontDialog control:
+S.N Event Description
+1. Apply
+  Occurs when the Apply button on the font dialog box is clicked.</value>
+  </data>
+  <metadata name="MenuStrip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+</root>

@@ -1,0 +1,283 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="RichTextBox1.Text" xml:space="preserve">
+    <value>SQL stands for Structured Query Language
+A standard language for working with database management systems
+Standardized by the American National Standards Institute (ANSI)
+The language of choice for interacting with database management systems
+
+Consists of a limited set of keywords
+Keywords construct statements called database queries
+Queries are submitted to the DBMS
+In response to queries, the DBMS carries out operations on its data</value>
+  </data>
+  <data name="RichTextBox2.Text" xml:space="preserve">
+    <value>Executing SQL statements
+
+The SELECT statement retrieves data from a database
+Used to select rows, columns, and tables
+The most basic format for a single table is:
+
+SELECT Columnlist
+FROM Table
+
+ColumnList must contain table column names separated by commas
+The following statement selects the ID and Salary columns from the SalesStaff table:
+
+SELECT ID,
+Salary
+FROM SalesStaff
+
+SQL Statements and Style
+
+There is no required formatting or capitalization of SQL statements
+The following queries are equivalent:
+
+SELECT ID, Salary FROM SalesStaff
+SELECT ID, Salary FROM SalesStaff
+SELECT ID, Salary FROM SalesStaff
+SELECT ID, Salary FROM SalesStaff
+
+As a matter of style and readability
+You should try to use consistent capitalization
+
+Calculated Columns
+
+You can create new columns from calculated column values
+For example, the following query:
+
+SELECT employeeId, hoursWorked * hourlyRate AS payAmount 
+FROM Payroll
+
+Multiplies the values of two columns 
+hoursWorked and hourlyRate
+Displays the result as a new column (alias)
+payAmount
+
+Updating data in the DataSet
+
+There are three operations that you can do in a DataSet namely, Add, Update and delete data.
+
+Adding Rows
+
+The following steps are used to add new rows to a table:
+1. Instantiate DataRow object using the NewRow method of the DataTable.
+2. Populate the columns with data.
+3. Call the Add method of the DataRow collection passing the DataRow object.
+
+Example : 
+
+Dim newDataRow as DataRow = 
+ dataBooks.Tables(“Titles”).NewRow
+newDataRow(“title”) = “New York”
+newDataRow(“type”) = “business”
+dataBooks.Tables(“Titles”.Rows.Add(newDataRow))
+
+Editing Rows
+
+The following steps are used to edit existing rows in a table:
+1. Call the  BeginEdit method of the row.
+2. Change the dta in the columns.
+3. Call the EndEdit or CancelEdit to accept or reject the changes.
+
+Example: 
+
+Dim editDataRow As DataRow = 
+        dataBooks.Tables(“Titles”).Rows(0)
+ editDataRow.BeginEdit()
+editdataRow(“Title”) = editDataRow(“Title”).ToString 
+      &amp; “ 1 “
+editDataRow.EndEdit()
+
+Deleting Data
+
+There are two ways to delete a row:
+Remove Method
+Delete Method
+ The delete method only marks the row for deletion in the DataSet (dateBooks as instance). To delete it permanently, the AcceptChanges method is called or to undo the deletion, the RejectChanges method is invoked.
+
+Example :
+
+Dim delRow As DataRow = 
+    datBooks.Tables("Titles").Rows(0)
+datBooks.Tables("Titles").Rows.Delete(delRow)
+
+To commit deletion, invoke AcceptChanges of the DataSet:
+datBooks.AcceptChanges()
+
+To undo deletion, invoke RejectChanges of the DataSet:
+datBooks.RejectChanges()
+
+Setting the Row Order with ORDER BY
+
+SQL Select has an optional ORDER BY clause that affects the order in which rows appear
+
+ORDER BY Last_Name, First_Name
+
+Displays rows in order by last name, then first
+Sort in descending order (high to low) using DESC
+
+ORDER BY Last_Name DESC
+
+ORDER BY clause appears after FROM clause
+
+SELECT First_Name, Last_Name, Date_Joined
+FROM Members
+ORDER BY Last_Name, First_Name
+
+Lists all members by last name, then first
+
+Selecting Rows with the WHERE Clause
+
+SQL Select has an optional WHERE clause that can be used to select (or filter) certain rows
+
+WHERE Last_Name = 'Gomez'
+
+Displays only rows where last name is Gomez
+Must be a defined column (in table or created)
+
+This example selects based on a created field
+
+SELECT Last_Name, hrsWorked * Rate AS payAmount
+FROM Payroll
+WHERE payAmount &gt; 1000
+ORDER BY Last_Name
+
+Selects those being paid more than $1,000
+
+Modifying the Query in a Data Source
+
+Dataset schema file contains an SQL query
+
+Created as part of schema file
+Named Fill, GetData() by default
+
+Right-click title bar of TableAdapter in schema
+
+Click Configure from pop-up
+Use Configuration Wizard 
+to change simple queries
+Query Builder often used 
+for complex queries</value>
+  </data>
+  <metadata name="MenuStrip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+</root>

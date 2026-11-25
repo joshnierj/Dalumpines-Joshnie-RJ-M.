@@ -1,0 +1,227 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="RichTextBox1.Text" xml:space="preserve">
+    <value>VB.Net - OpenFileDialog Control
+
+The OpenFileDialog control prompts the user to open a file and allows the user to select a file to open. The user can check if the file exists and then open it. The OpenFileDialog control class inherits from the abstract class FileDialog.
+
+If the ShowReadOnly property is set to True, then a read-only check box appears in the dialog box. You can also set the ReadOnlyChecked property to True, so that the read-only check box appears checked.
+
+Properties of the OpenFileDialog Control
+
+The following are some of the commonly used properties of the OpenFileDialog control:
+S.N Property Description
+1. AddExtension
+   Gets or sets a value indicating whether the dialog box automatically adds an extension to a file name if the user omits the extension.
+2. AutoUpgradeEnabled
+   Gets or sets a value indicating whether this FileDialog instance should automatically upgrade appearance and behavior when running on Windows Vista.
+3. CheckFileExists
+   Gets or sets a value indicating whether the dialog box displays a warning if the user specifies a file name that does not exist.
+4. CheckPathExists
+   Gets or sets a value indicating whether the dialog box displays a warning if the user specifies a path that does not exist.
+5. CustomPlaces
+   Gets the custom places collection for this FileDialog instance.
+6. DefaultExt
+   Gets or sets the default file name extension.
+7. DereferenceLinks
+    Gets or sets a value indicating whether the dialog box returns the location of the file referenced by the shortcut or whether it returns the location of the shortcut (.lnk).
+8. FileName
+   Gets or sets a string containing the file name selected in the file dialog box.
+9. FileNames
+  Gets the file names of all selected files in the dialog box.
+10. Filter
+   Gets or sets the current file name filter string, which determines the choices that appear in the "Save as file type" or "Files of type" box in the dialog box.
+11. FilterIndex
+   Gets or sets the index of the filter currently selected in the file dialog box.
+12. InitialDirectory
+   Gets or sets the initial directory displayed by the file dialog box.
+13. Multiselect
+   Gets or sets a value indicating whether the dialog box allows multiple files to be selected.
+14. ReadOnlyChecked
+   Gets or sets a value indicating whether the read-only check box is selected.
+15. RestoreDirectory
+   Gets or sets a value indicating whether the dialog box restores the current directory before closing.
+16. SafeFileName
+   Gets the file name and extension for the file selected in the dialog box. The file name does not include the path.
+17. SafeFileNames
+   Gets an array of file names and extensions for all the selected files in the dialog box. The file names do not include the path.
+18. ShowHelp
+   Gets or sets a value indicating whether the Help button is displayed in the file dialog box.
+19. ShowReadOnly
+   Gets or sets a value indicating whether the dialog box contains a read-only check box.
+20. SupportMultiDottedExtensions
+   Gets or sets whether the dialog box supports displaying and saving files that have multiple file name extensions.
+21. Title
+    Gets or sets the file dialog box title.
+22. ValidateNames
+   Gets or sets a value indicating whether the dialog box accepts only valid Win32 file names.
+
+Properties of the SaveFileDialog Control
+
+The following are some of the commonly used properties of the SaveFileDialog control:
+S.N  Property Description
+1. AddExtension
+    Gets or sets a value indicating whether the dialog box automatically adds an extension to a file name if the user omits the extension.
+2. CheckFileExists
+    Gets or sets a value indicating whether the dialog box displays a warning if the user specifies a file name that does not exist.
+3. CheckPathExists
+   Gets or sets a value indicating whether the dialog box displays a warning if the user specifies a path that does not exist.
+4. CreatePrompt
+    Gets or sets a value indicating whether the dialog box prompts the user for permission to create a file if the user specifies a file that does not exist.
+5. DefaultExt
+   Gets or sets the default file name extension.
+6. DereferenceLinks
+   Gets or sets a value indicating whether the dialog box returns the location of the file referenced by the shortcut or whether it returns the location of the shortcut (.lnk).
+7. FileName
+   Gets or sets a string containing the file name selected in the file dialog box.
+8. FileNames
+   Gets the file names of all selected files in the dialog box.
+9. Filter
+    Gets or sets the current file name filter string, which determines the choices that appear in the "Save as file type" or "Files of type" box in the dialog box.
+10. FilterIndex
+   Gets or sets the index of the filter currently selected in the file dialog box.
+11. InitialDirectory
+  Gets or sets the initial directory displayed by the file dialog box.
+12. OverwritePrompt
+   Gets or sets a value indicating whether the Save As dialog box displays a warning if the user specifies a file name that already exists.
+13. RestoreDirectory
+  Gets or sets a value indicating whether the dialog box restores the current directory before closing.
+14. ShowHelp
+  Gets or sets a value indicating whether the Help button is displayed in the file dialog box.
+15. SupportMultiDottedExtensions
+  Gets or sets whether the dialog box supports displaying and saving files that have multiple file name extensions.
+16. Title
+  Gets or sets the file dialog box title.
+17. ValidateNames
+  Gets or sets a value indicating whether the dialog box accepts only valid Win32 file names.
+
+Methods of the SaveFileDialog Control
+
+The following are some of the commonly used methods of the SaveFileDialog control:
+S.N Method Name &amp; Description
+1. OpenFile
+Opens the file with read/write permission.
+2. Reset
+Resets all dialog box options to their default values.</value>
+  </data>
+  <metadata name="MenuStrip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
+</root>
