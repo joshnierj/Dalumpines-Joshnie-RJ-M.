@@ -122,13 +122,13 @@ Partial Class Form60
         ' NetFrameworkToolStripMenuItem
         ' 
         NetFrameworkToolStripMenuItem.Name = "NetFrameworkToolStripMenuItem"
-        NetFrameworkToolStripMenuItem.Size = New Size(164, 22)
+        NetFrameworkToolStripMenuItem.Size = New Size(180, 22)
         NetFrameworkToolStripMenuItem.Text = ".Net Framework"
         ' 
         ' ReturnToHomeToolStripMenuItem
         ' 
         ReturnToHomeToolStripMenuItem.Name = "ReturnToHomeToolStripMenuItem"
-        ReturnToHomeToolStripMenuItem.Size = New Size(164, 22)
+        ReturnToHomeToolStripMenuItem.Size = New Size(180, 22)
         ReturnToHomeToolStripMenuItem.Text = "Return to Home"
         ' 
         ' Form60

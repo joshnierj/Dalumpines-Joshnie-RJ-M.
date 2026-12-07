@@ -27,6 +27,7 @@ Partial Class Form76
         PictureBox1 = New PictureBox()
         btnCar = New Button()
         GameTimer = New Timer(components)
+        Button1 = New Button()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
@@ -54,11 +55,22 @@ Partial Class Form76
         ' 
         GameTimer.Interval = 20
         ' 
+        ' Button1
+        ' 
+        Button1.Font = New Font("Nirmala UI", 14.25F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        Button1.Location = New Point(79, 42)
+        Button1.Name = "Button1"
+        Button1.Size = New Size(72, 32)
+        Button1.TabIndex = 2
+        Button1.Text = "Exit"
+        Button1.UseVisualStyleBackColor = True
+        ' 
         ' Form76
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(1105, 643)
+        Controls.Add(Button1)
         Controls.Add(btnCar)
         Controls.Add(PictureBox1)
         Name = "Form76"
@@ -70,4 +82,5 @@ Partial Class Form76
     Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents btnCar As Button
     Friend WithEvents GameTimer As Timer
+    Friend WithEvents Button1 As Button
 End Class

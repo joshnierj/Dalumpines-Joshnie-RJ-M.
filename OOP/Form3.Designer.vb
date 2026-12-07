@@ -24,12 +24,6 @@ Partial Class Form3
     Private Sub InitializeComponent()
         Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(Form3))
         Label1 = New Label()
-        MenuStrip1 = New MenuStrip()
-        EncapsulationToolStripMenuItem = New ToolStripMenuItem()
-        ObjectAndClassesToolStripMenuItem = New ToolStripMenuItem()
-        InheritanceToolStripMenuItem = New ToolStripMenuItem()
-        PolymorphismToolStripMenuItem = New ToolStripMenuItem()
-        ReturnToHomeToolStripMenuItem = New ToolStripMenuItem()
         PictureBox1 = New PictureBox()
         RichTextBox1 = New RichTextBox()
         PictureBox2 = New PictureBox()
@@ -45,9 +39,15 @@ Partial Class Form3
         Label7 = New Label()
         Label8 = New Label()
         Label9 = New Label()
-        MenuStrip1.SuspendLayout()
+        MenuStrip1 = New MenuStrip()
+        EncapsulationToolStripMenuItem = New ToolStripMenuItem()
+        ObjectAndClassesToolStripMenuItem = New ToolStripMenuItem()
+        InheritanceToolStripMenuItem = New ToolStripMenuItem()
+        PToolStripMenuItem = New ToolStripMenuItem()
+        ReturnToHomeToolStripMenuItem = New ToolStripMenuItem()
         CType(PictureBox1, ComponentModel.ISupportInitialize).BeginInit()
         CType(PictureBox2, ComponentModel.ISupportInitialize).BeginInit()
+        MenuStrip1.SuspendLayout()
         SuspendLayout()
         ' 
         ' Label1
@@ -60,48 +60,6 @@ Partial Class Form3
         Label1.Size = New Size(310, 47)
         Label1.TabIndex = 0
         Label1.Text = "ENCAPSULATION"
-        ' 
-        ' MenuStrip1
-        ' 
-        MenuStrip1.BackColor = SystemColors.ButtonHighlight
-        MenuStrip1.Items.AddRange(New ToolStripItem() {EncapsulationToolStripMenuItem})
-        MenuStrip1.Location = New Point(0, 0)
-        MenuStrip1.Name = "MenuStrip1"
-        MenuStrip1.Size = New Size(1120, 24)
-        MenuStrip1.TabIndex = 2
-        MenuStrip1.Text = "MenuStrip1"
-        ' 
-        ' EncapsulationToolStripMenuItem
-        ' 
-        EncapsulationToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {ObjectAndClassesToolStripMenuItem, InheritanceToolStripMenuItem, PolymorphismToolStripMenuItem, ReturnToHomeToolStripMenuItem})
-        EncapsulationToolStripMenuItem.Font = New Font("Arial", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        EncapsulationToolStripMenuItem.Name = "EncapsulationToolStripMenuItem"
-        EncapsulationToolStripMenuItem.Size = New Size(99, 20)
-        EncapsulationToolStripMenuItem.Text = "Encapsulation"
-        ' 
-        ' ObjectAndClassesToolStripMenuItem
-        ' 
-        ObjectAndClassesToolStripMenuItem.Name = "ObjectAndClassesToolStripMenuItem"
-        ObjectAndClassesToolStripMenuItem.Size = New Size(184, 22)
-        ObjectAndClassesToolStripMenuItem.Text = "Object and Classes"
-        ' 
-        ' InheritanceToolStripMenuItem
-        ' 
-        InheritanceToolStripMenuItem.Name = "InheritanceToolStripMenuItem"
-        InheritanceToolStripMenuItem.Size = New Size(184, 22)
-        InheritanceToolStripMenuItem.Text = "Inheritance"
-        ' 
-        ' PolymorphismToolStripMenuItem
-        ' 
-        PolymorphismToolStripMenuItem.Name = "PolymorphismToolStripMenuItem"
-        PolymorphismToolStripMenuItem.Size = New Size(184, 22)
-        PolymorphismToolStripMenuItem.Text = "Polymorphism"
-        ' 
-        ' ReturnToHomeToolStripMenuItem
-        ' 
-        ReturnToHomeToolStripMenuItem.Name = "ReturnToHomeToolStripMenuItem"
-        ReturnToHomeToolStripMenuItem.Size = New Size(184, 22)
-        ReturnToHomeToolStripMenuItem.Text = "Return to Home"
         ' 
         ' PictureBox1
         ' 
@@ -271,6 +229,47 @@ Partial Class Form3
         Label9.TabIndex = 31
         Label9.Text = "Try this!!!"
         ' 
+        ' MenuStrip1
+        ' 
+        MenuStrip1.Items.AddRange(New ToolStripItem() {EncapsulationToolStripMenuItem})
+        MenuStrip1.Location = New Point(0, 0)
+        MenuStrip1.Name = "MenuStrip1"
+        MenuStrip1.Size = New Size(1120, 24)
+        MenuStrip1.TabIndex = 32
+        MenuStrip1.Text = "MenuStrip1"
+        ' 
+        ' EncapsulationToolStripMenuItem
+        ' 
+        EncapsulationToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {ObjectAndClassesToolStripMenuItem, InheritanceToolStripMenuItem, PToolStripMenuItem, ReturnToHomeToolStripMenuItem})
+        EncapsulationToolStripMenuItem.Font = New Font("Arial", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        EncapsulationToolStripMenuItem.Name = "EncapsulationToolStripMenuItem"
+        EncapsulationToolStripMenuItem.Size = New Size(99, 20)
+        EncapsulationToolStripMenuItem.Text = "Encapsulation"
+        ' 
+        ' ObjectAndClassesToolStripMenuItem
+        ' 
+        ObjectAndClassesToolStripMenuItem.Name = "ObjectAndClassesToolStripMenuItem"
+        ObjectAndClassesToolStripMenuItem.Size = New Size(184, 22)
+        ObjectAndClassesToolStripMenuItem.Text = "Object and Classes"
+        ' 
+        ' InheritanceToolStripMenuItem
+        ' 
+        InheritanceToolStripMenuItem.Name = "InheritanceToolStripMenuItem"
+        InheritanceToolStripMenuItem.Size = New Size(184, 22)
+        InheritanceToolStripMenuItem.Text = "Inheritance"
+        ' 
+        ' PToolStripMenuItem
+        ' 
+        PToolStripMenuItem.Name = "PToolStripMenuItem"
+        PToolStripMenuItem.Size = New Size(184, 22)
+        PToolStripMenuItem.Text = "Polymorphism"
+        ' 
+        ' ReturnToHomeToolStripMenuItem
+        ' 
+        ReturnToHomeToolStripMenuItem.Name = "ReturnToHomeToolStripMenuItem"
+        ReturnToHomeToolStripMenuItem.Size = New Size(184, 22)
+        ReturnToHomeToolStripMenuItem.Text = "Return to Home"
+        ' 
         ' Form3
         ' 
         AutoScaleDimensions = New SizeF(7F, 15F)
@@ -298,21 +297,15 @@ Partial Class Form3
         MainMenuStrip = MenuStrip1
         Name = "Form3"
         Text = "Introduction to OOP"
-        MenuStrip1.ResumeLayout(False)
-        MenuStrip1.PerformLayout()
         CType(PictureBox1, ComponentModel.ISupportInitialize).EndInit()
         CType(PictureBox2, ComponentModel.ISupportInitialize).EndInit()
+        MenuStrip1.ResumeLayout(False)
+        MenuStrip1.PerformLayout()
         ResumeLayout(False)
         PerformLayout()
     End Sub
 
     Friend WithEvents Label1 As Label
-    Friend WithEvents MenuStrip1 As MenuStrip
-    Friend WithEvents EncapsulationToolStripMenuItem As ToolStripMenuItem
-    Friend WithEvents ObjectAndClassesToolStripMenuItem As ToolStripMenuItem
-    Friend WithEvents InheritanceToolStripMenuItem As ToolStripMenuItem
-    Friend WithEvents PolymorphismToolStripMenuItem As ToolStripMenuItem
-    Friend WithEvents ReturnToHomeToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents PictureBox1 As PictureBox
     Friend WithEvents RichTextBox1 As RichTextBox
     Friend WithEvents Button2 As Button
@@ -331,4 +324,10 @@ Partial Class Form3
     Friend WithEvents Label7 As Label
     Friend WithEvents Label8 As Label
     Friend WithEvents Label9 As Label
+    Friend WithEvents MenuStrip1 As MenuStrip
+    Friend WithEvents EncapsulationToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents ObjectAndClassesToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents InheritanceToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents PToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents ReturnToHomeToolStripMenuItem As ToolStripMenuItem
 End Class

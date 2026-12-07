@@ -46,7 +46,7 @@ Partial Class Form75
         PictureBox1.BackgroundImageLayout = ImageLayout.Stretch
         PictureBox1.Location = New Point(3, 2)
         PictureBox1.Name = "PictureBox1"
-        PictureBox1.Size = New Size(761, 541)
+        PictureBox1.Size = New Size(763, 541)
         PictureBox1.TabIndex = 1
         PictureBox1.TabStop = False
         ' 

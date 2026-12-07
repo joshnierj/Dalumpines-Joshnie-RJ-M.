@@ -136,7 +136,7 @@ An MDI application must have at least two Form, the parent Form and one or more 
   <data name="PictureBox2.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAAZQAAADPCAYAAADS+ycgAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        vgAADr4B6kKxwAAAP7NJREFUeF7t3edzI+mdJ3jOSBszsbO3cRtxs3/Bvdi93T1pR3cvNibGaG7n9nZ2
+        vQAADr0BR/uQrQAAP7NJREFUeF7t3edzI+mdJ3jOSBszsbO3cRtxs3/Bvdi93T1pR3cvNibGaG7n9nZ2
         pJa0o+5Rt1rqbrVRG7WtbnW1d9Vd3rKK3gEECEOCDgAJ0HsDkABBT4Kg9wQBkCz6qu/F70mABJMOqEKp
         uqp+jPgEgMSTDzJBIL94Mp8nM+6rc/EwlDXB2tKLMtsgyu1y7h0VbW6Ut3lQ1u5BmSPc0CGOe14u2rKR
         lo+mLBmOovyd1C2fdpho6o6mbKi8fNphoikbbfloy0ZaPpqyofLyaUeJtPydLEek5SMvayXtHljb3RGi
@@ -414,7 +414,7 @@ An MDI application must have at least two Form, the parent Form and one or more 
   <data name="PictureBox3.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAAeIAAADaCAYAAAB6t0HXAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        vgAADr4B6kKxwAAAR4NJREFUeF7t3Xl4G+l9J3gd3e2W2vIRx/E8SXYTJ/ZMsjuzz7OebMZOnDg7M9md
+        vQAADr0BR/uQrQAAR4NJREFUeF7t3Xl4G+l9J3gd3e2W2vIRx/E8SXYTJ/ZMsjuzz7OebMZOnDg7M9md
         rPdJ1pOJZzfOMRMfndiduNOHRFJnq92SulstqdXd6kMXb+LkKd6kREq8SRC870sSKfHCyVuU/N3nLQAk
         8CsAhSJAEAR/f3wEsN73/VWhINQXdQDY1Te5iP/w9m28dD0fORWpuFqUhr+9XIDPvtKIAwfN+NIrdfjM
         y414+mAHnkrqxVOHe7EnqRd7xf2kLjyT2I59R7vxzOEuPH24G3sP92DP4T7sEf3E/SNd2HO4A3sTzHg2

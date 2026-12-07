@@ -481,8 +481,33 @@
     End Sub
 
     Private Sub Level3ToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles Level3ToolStripMenuItem.Click
-        Dim form76 As New Form76
-        form76.Show()
+        Dim form82 As New Form82
+        form82.Show()
+        Me.Hide()
+
+    End Sub
+
+    Private Sub ActivityToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ActivityToolStripMenuItem.Click
+        Dim form77 As New Form77
+        form77.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub ActivityToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles ActivityToolStripMenuItem1.Click
+        Dim form79 As New Form79
+        form79.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub ActivityToolStripMenuItem2_Click(sender As Object, e As EventArgs) Handles ActivityToolStripMenuItem2.Click
+        Dim form80 As New Form80
+        form80.Show()
+        Me.Hide()
+    End Sub
+
+    Private Sub ActivtyToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ActivtyToolStripMenuItem.Click
+        Dim form81 As New Form81
+        form81.Show()
         Me.Hide()
 
     End Sub

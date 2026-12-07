@@ -117,9 +117,6 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <metadata name="MenuStrip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>17, 17</value>
-  </metadata>
   <data name="RichTextBox1.Text" xml:space="preserve">
     <value>Polymorphism is a fundamental concept in object-oriented treated as instances of a common superclass. It enables a single interface to represent different underlying data types or behaviors, facilitating flexibility and extensibility in code. Polymorphism can be achieved through method overriding, where a subclass provides a specific implementation of a method defined in its superclass, or through method overloading, where multiple methods share the same name but differ in parameters. This concept is essential for designing systems that are modular, maintainable, and scalable.
 
@@ -2587,7 +2584,7 @@ Dim a As Animal = New Dog()
   <data name="Button1.BackgroundImage" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         iVBORw0KGgoAAAANSUhEUgAAB4AAAAeACAIAAACgwN2RAAAABGdBTUEAALGPC/xhBQAAAAlwSFlzAAAO
-        vQAADr0BR/uQrQAA/7JJREFUeF7s3Qd8XQX9//8z771p2UMEFVCciFtGk9yZtGxB9l4iG6Ujuy0UQb/u
+        vAAADrwBlbxySQAA/7JJREFUeF7s3Qd8XQX9//8z771p2UMEFVCciFtGk9yZtGxB9l4iG6Ujuy0UQb/u
         gaKIg6GyZTS7oEKb3Jub0bLcispqcvdN0ja54/wfn3NuQ23w91f0AG1fj8fz0Uea3KbJvedmvM/nvD+K
         lRoGAAAAAAAAAOC1S4/In5mKcnrYSq+zsk8pVmoIAAAAAAAAAID/wrCVHCylBsvpoXJ6qJQaLKWGrPQ6
         xUoNAAAAAAAAAADw2iUHy4m4lRoo2YrJeCk1aGVGCKABAAAAAAAAAP+dtKTP9gsxJ4O2A+hhAmgAAAAA
@@ -11775,6 +11772,9 @@ Dim a As Animal = New Dog()
         aAAAAAAAIv5FgP4nyJ7PLPlWfBUAAAAASUVORK5CYII=
 </value>
   </data>
+  <metadata name="MenuStrip1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 17</value>
+  </metadata>
   <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>61</value>
   </metadata>

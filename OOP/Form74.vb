@@ -4,11 +4,11 @@ Imports System.Windows.Forms
 
 Public Class Form74
 
-    Private Const COLS As Integer = 41          ' must be odd
-    Private Const ROWS As Integer = 41          ' must be odd
-    Private Const CELL As Integer = 16          ' pixels per cell
-    Private Const START_TIME As Integer = 600   ' countdown in seconds
-    Private Const EXTRA_LOOPS As Integer = 60   ' extra openings for decoy routes
+    Private Const COLS As Integer = 41
+    Private Const ROWS As Integer = 41
+    Private Const CELL As Integer = 16
+    Private Const START_TIME As Integer = 600
+    Private Const EXTRA_LOOPS As Integer = 60
 
     Private walls(ROWS - 1, COLS - 1) As Boolean
     Private px As Integer, py As Integer
@@ -16,9 +16,6 @@ Public Class Form74
     Private gameOver As Boolean
     Private rnd As New Random()
 
-    '------------------------------------------------------------
-    ' Startup
-    '------------------------------------------------------------
     Private Sub Form74_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Me.KeyPreview = True
         GameTimer.Interval = 1000
@@ -33,9 +30,6 @@ Public Class Form74
         PictureBox1.Refresh()
     End Sub
 
-    '------------------------------------------------------------
-    ' New game: make a new maze and redraw
-    '------------------------------------------------------------
     Private Sub NewGame()
         gameOver = False
         timeLeft = START_TIME
@@ -51,9 +45,6 @@ Public Class Form74
         PictureBox1.Invalidate()
     End Sub
 
-    '------------------------------------------------------------
-    ' Maze generation (recursive backtracker)
-    '------------------------------------------------------------
     Private Sub GenerateMaze()
         For r As Integer = 0 To ROWS - 1
             For c As Integer = 0 To COLS - 1
@@ -91,9 +82,6 @@ Public Class Form74
         Loop
     End Sub
 
-    '------------------------------------------------------------
-    ' Knock out random walls to create decoy routes
-    '------------------------------------------------------------
     Private Sub AddDecoyLoops()
         Dim made As Integer = 0
         Do While made < EXTRA_LOOPS
@@ -106,9 +94,6 @@ Public Class Form74
         Loop
     End Sub
 
-    '------------------------------------------------------------
-    ' Draw the maze and player on the PictureBox
-    '------------------------------------------------------------
     Private Sub PictureBox1_Paint(sender As Object, e As PaintEventArgs) Handles PictureBox1.Paint
         Dim g As Graphics = e.Graphics
 
@@ -125,13 +110,9 @@ Public Class Form74
             Next
         Next
 
-        ' Player
         g.FillEllipse(Brushes.Crimson, px * CELL + 3, py * CELL + 3, CELL - 6, CELL - 6)
     End Sub
 
-    '------------------------------------------------------------
-    ' Keyboard movement
-    '------------------------------------------------------------
     Private Sub Form74_KeyDown(sender As Object, e As KeyEventArgs) Handles Me.KeyDown
         If gameOver Then Return
 
@@ -160,9 +141,6 @@ Public Class Form74
         If px = COLS - 2 AndAlso py = ROWS - 2 Then WinGame()
     End Sub
 
-    '------------------------------------------------------------
-    ' Countdown
-    '------------------------------------------------------------
     Private Sub GameTimer_Tick(sender As Object, e As EventArgs) Handles GameTimer.Tick
         timeLeft -= 1
         lblTime.Text = "Time: " & FormatTime(timeLeft)
@@ -173,9 +151,6 @@ Public Class Form74
         Return TimeSpan.FromSeconds(Math.Max(0, seconds)).ToString("mm\:ss")
     End Function
 
-    '------------------------------------------------------------
-    ' Win / lose
-    '------------------------------------------------------------
     Private Sub WinGame()
         gameOver = True
         GameTimer.Stop()
@@ -196,6 +171,6 @@ Public Class Form74
         Dim form75 As New Form75
         form75.Show()
         Me.Hide()
-
     End Sub
+
 End Class

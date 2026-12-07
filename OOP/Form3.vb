@@ -1,29 +1,4 @@
 ﻿Public Class Form3
-    Private Sub ObjectAndClassesToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ObjectAndClassesToolStripMenuItem.Click
-        Dim form2 As New Form2
-        form2.Show()
-        Me.Hide()
-    End Sub
-
-    Private Sub ReturnToHomeToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ReturnToHomeToolStripMenuItem.Click
-        Dim form1 As New Form1
-        form1.Show()
-        Me.Hide()
-    End Sub
-
-    Private Sub InheritanceToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles InheritanceToolStripMenuItem.Click
-        Dim form4 As New Form4
-        form4.Show()
-        Me.Hide()
-    End Sub
-
-    Private Sub PolymorphismnuItem_Click(sender As Object, e As EventArgs) Handles PolymorphismToolStripMenuItem.Click
-        Dim form5 As New Form5
-        form5.Show()
-        Me.Hide()
-    End Sub
-
-
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Me.ActiveControl = Nothing
     End Sub
@@ -92,6 +67,34 @@
         Else
             Label4.Text = "Insufficient balance."
         End If
+
+    End Sub
+
+    Private Sub ObjectAndClassesToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ObjectAndClassesToolStripMenuItem.Click
+        Dim form2 As New Form2
+        form2.Show()
+        Me.Hide()
+
+    End Sub
+
+    Private Sub InheritanceToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles InheritanceToolStripMenuItem.Click
+        Dim form4 As New Form4
+        form4.Show()
+        Me.Hide()
+
+    End Sub
+
+    Private Sub PToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles PToolStripMenuItem.Click
+        Dim form5 As New Form5
+        form5.Show()
+        Me.Hide()
+
+    End Sub
+
+    Private Sub ReturnToHomeToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ReturnToHomeToolStripMenuItem.Click
+        Dim form1 As New Form1
+        form1.Show()
+        Me.Hide()
 
     End Sub
 End Class

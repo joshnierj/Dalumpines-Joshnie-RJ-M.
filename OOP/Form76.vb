@@ -7,14 +7,16 @@ Public Class Form76
     Private Const LANE_COUNT As Integer = 4
     Private Const START_LANE As Integer = 1
     Private Const LANE_SPACING As Integer = 106
+    Private Const BASE_SPEED As Single = 3.0F
+    Private Const MAX_SPEED As Single = 14.0F
 
     Private Class Vehicle
         Public X As Single
         Public Y As Integer
         Public Width As Integer
         Public Height As Integer
-        Public Kind As Integer     ' 0 = car, 1 = truck, 2 = cone
-        Public Speed As Single     ' extra speed toward the player
+        Public Kind As Integer
+        Public Speed As Single
         Public Body As Color
         Public Lane As Integer
 
@@ -41,28 +43,22 @@ Public Class Form76
                                              Color.MediumPurple, Color.Gold, Color.White,
                                              Color.Teal, Color.HotPink}
 
-    '------------------------------------------------------------
-    ' Startup
-    '------------------------------------------------------------
     Private Sub Form76_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Me.KeyPreview = True
         GameTimer.Interval = 20
 
         roadSource = PictureBox1.BackgroundImage
 
-        ' Copy the car image so hiding the button can't dispose it
         If btnCar.Image IsNot Nothing Then
             carImage = CType(btnCar.Image.Clone(), Image)
         ElseIf btnCar.BackgroundImage IsNot Nothing Then
             carImage = CType(btnCar.BackgroundImage.Clone(), Image)
         End If
 
-        ' The road draws the car, so hide the button
         btnCar.Image = Nothing
         btnCar.Text = ""
         btnCar.Visible = False
 
-        ' Make sure the car has a usable size
         If btnCar.Width < 20 OrElse btnCar.Height < 20 Then
             btnCar.Size = New Size(108, 68)
         End If
@@ -77,9 +73,6 @@ Public Class Form76
         ResetRace()
     End Sub
 
-    '------------------------------------------------------------
-    ' Make one road tile that can be repeated sideways forever
-    '------------------------------------------------------------
     Private Sub BuildRoadTile()
         If roadTile IsNot Nothing Then roadTile.Dispose()
         roadTile = Nothing
@@ -93,14 +86,11 @@ Public Class Form76
         End Using
     End Sub
 
-    '------------------------------------------------------------
-    ' Put the game back to the start
-    '------------------------------------------------------------
     Private Sub ResetRace()
         GameTimer.Stop()
         racing = False
         carX = startX
-        carSpeed = 3.0F
+        carSpeed = BASE_SPEED
         distance = 0
         scrollX = 0
         currentLane = START_LANE
@@ -110,9 +100,6 @@ Public Class Form76
         Me.Text = "Click the car to start!"
     End Sub
 
-    '------------------------------------------------------------
-    ' Start the drive (called when the car is clicked)
-    '------------------------------------------------------------
     Private Sub StartRace()
         If racing Then Return
         ResetRace()
@@ -126,9 +113,6 @@ Public Class Form76
         If carArea.Contains(e.Location) Then StartRace()
     End Sub
 
-    '------------------------------------------------------------
-    ' Lane changes (works even when the form has focus)
-    '------------------------------------------------------------
     Protected Overrides Function ProcessCmdKey(ByRef msg As Message, keyData As Keys) As Boolean
         If racing Then
             If keyData = Keys.Up OrElse keyData = Keys.W Then
@@ -150,14 +134,10 @@ Public Class Form76
         End If
     End Sub
 
-    '------------------------------------------------------------
-    ' Game loop
-    '------------------------------------------------------------
     Private Sub GameTimer_Tick(sender As Object, e As EventArgs) Handles GameTimer.Tick
         If Not racing Then Return
 
-        ' Speed up slowly, and scroll the road to match
-        carSpeed = Math.Min(8.0F, carSpeed + 0.002F)
+        carSpeed = Math.Min(MAX_SPEED, BASE_SPEED + distance / 500.0F)
         distance += carSpeed
         scrollX += carSpeed
         If roadTile IsNot Nothing Then
@@ -166,21 +146,20 @@ Public Class Form76
             Loop
         End If
 
-        ' Spawn new traffic
         spawnCountdown -= 1
         If spawnCountdown <= 0 Then
             SpawnVehicle()
-            spawnCountdown = rnd.Next(25, 55)
+            Dim minGap As Integer = CInt(Math.Max(12, 45 - carSpeed * 2))
+            Dim maxGap As Integer = CInt(Math.Max(20, 70 - carSpeed * 3))
+            spawnCountdown = rnd.Next(minGap, maxGap)
         End If
 
-        ' Move traffic toward the player
         For i As Integer = vehicles.Count - 1 To 0 Step -1
             Dim v As Vehicle = vehicles(i)
             v.X -= carSpeed + v.Speed
             If v.X + v.Width < 0 Then vehicles.RemoveAt(i)
         Next
 
-        ' Crash check
         Dim carRect As Rectangle = GetCarRect()
         For Each v As Vehicle In vehicles
             If carRect.IntersectsWith(v.Bounds()) Then
@@ -197,13 +176,9 @@ Public Class Form76
         Return New Rectangle(CInt(carX) + 6, lanes(currentLane) + 6, btnCar.Width - 12, btnCar.Height - 12)
     End Function
 
-    '------------------------------------------------------------
-    ' Create a random obstacle: car, truck, or cone
-    '------------------------------------------------------------
     Private Sub SpawnVehicle()
         Dim lane As Integer = rnd.Next(LANE_COUNT)
 
-        ' Don't place a vehicle right on top of another one in the same lane
         For Each other As Vehicle In vehicles
             If other.Lane = lane AndAlso other.X > PictureBox1.Width - 200 Then Return
         Next
@@ -239,9 +214,6 @@ Public Class Form76
         vehicles.Add(v)
     End Sub
 
-    '------------------------------------------------------------
-    ' Drawing: road, traffic, then the player's car
-    '------------------------------------------------------------
     Private Sub PictureBox1_Paint(sender As Object, e As PaintEventArgs) Handles PictureBox1.Paint
         Dim g As Graphics = e.Graphics
 
@@ -258,24 +230,19 @@ Public Class Form76
             DrawVehicle(g, v)
         Next
 
-        ' The player's car
         Dim carRect As New Rectangle(CInt(carX), lanes(currentLane), btnCar.Width, btnCar.Height)
         If carImage IsNot Nothing Then
             g.DrawImage(carImage, carRect)
         Else
-            ' Fallback: a red box, so you can see where the car is
             g.FillRectangle(Brushes.Red, carRect)
             g.DrawRectangle(Pens.Black, carRect)
         End If
     End Sub
 
-
-
     Private Sub DrawVehicle(g As Graphics, v As Vehicle)
         Dim r As Rectangle = v.Bounds()
 
         If v.Kind = 2 Then
-            ' Traffic cone
             Dim pts() As Point = {New Point(r.X + r.Width \ 2, r.Y),
                                   New Point(r.Right, r.Bottom),
                                   New Point(r.X, r.Bottom)}
@@ -285,36 +252,28 @@ Public Class Form76
             Return
         End If
 
-        ' Body
         Using b As New SolidBrush(v.Body)
             g.FillRectangle(b, r)
         End Using
         g.DrawRectangle(Pens.Black, r)
 
-        ' Wheels (top and bottom)
         g.FillRectangle(Brushes.Black, r.X + 10, r.Y - 4, 14, 6)
         g.FillRectangle(Brushes.Black, r.Right - 24, r.Y - 4, 14, 6)
         g.FillRectangle(Brushes.Black, r.X + 10, r.Bottom - 2, 14, 6)
         g.FillRectangle(Brushes.Black, r.Right - 24, r.Bottom - 2, 14, 6)
 
         If v.Kind = 1 Then
-            ' Truck: cab at the front (left), cargo box behind it
             g.FillRectangle(Brushes.LightBlue, r.X + 4, r.Y + 6, 26, r.Height - 12)
             g.DrawRectangle(Pens.Black, r.X + 36, r.Y + 6, r.Width - 46, r.Height - 12)
         Else
-            ' Car: windshield at the front, rear window behind
             g.FillRectangle(Brushes.LightCyan, r.X + 10, r.Y + 8, r.Width \ 4, r.Height - 16)
             g.FillRectangle(Brushes.DimGray, r.X + r.Width \ 2, r.Y + 10, r.Width \ 4, r.Height - 20)
         End If
 
-        ' Headlights on the front
         g.FillRectangle(Brushes.Yellow, r.X, r.Y + 6, 4, 6)
         g.FillRectangle(Brushes.Yellow, r.X, r.Bottom - 12, 4, 6)
     End Sub
 
-    '------------------------------------------------------------
-    ' Game over
-    '------------------------------------------------------------
     Private Sub Crash()
         racing = False
         GameTimer.Stop()
@@ -324,4 +283,9 @@ Public Class Form76
         ResetRace()
     End Sub
 
+    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
+        Dim form82 As New Form82()
+        form82.Show()
+        Me.Hide()
+    End Sub
 End Class

@@ -47,7 +47,7 @@ Partial Class Form50
         ' btnClear
         ' 
         btnClear.Font = New Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnClear.Location = New Point(504, 406)
+        btnClear.Location = New Point(218, 406)
         btnClear.Name = "btnClear"
         btnClear.Size = New Size(99, 34)
         btnClear.TabIndex = 0
@@ -57,7 +57,7 @@ Partial Class Form50
         ' btnExit
         ' 
         btnExit.Font = New Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnExit.Location = New Point(630, 406)
+        btnExit.Location = New Point(341, 406)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(105, 34)
         btnExit.TabIndex = 1
@@ -67,7 +67,7 @@ Partial Class Form50
         ' btnSubmit
         ' 
         btnSubmit.Font = New Font("Segoe UI Semibold", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        btnSubmit.Location = New Point(393, 406)
+        btnSubmit.Location = New Point(108, 406)
         btnSubmit.Name = "btnSubmit"
         btnSubmit.Size = New Size(89, 34)
         btnSubmit.TabIndex = 2
@@ -78,7 +78,7 @@ Partial Class Form50
         ' 
         Label1.AutoSize = True
         Label1.Font = New Font("Arial", 18F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        Label1.Location = New Point(393, 71)
+        Label1.Location = New Point(145, 98)
         Label1.Name = "Label1"
         Label1.Size = New Size(310, 29)
         Label1.TabIndex = 5
@@ -86,7 +86,7 @@ Partial Class Form50
         ' 
         ' txtName
         ' 
-        txtName.Location = New Point(462, 127)
+        txtName.Location = New Point(204, 171)
         txtName.Name = "txtName"
         txtName.Size = New Size(216, 23)
         txtName.TabIndex = 6
@@ -94,7 +94,7 @@ Partial Class Form50
         ' cmbCourse
         ' 
         cmbCourse.FormattingEnabled = True
-        cmbCourse.Location = New Point(462, 171)
+        cmbCourse.Location = New Point(204, 208)
         cmbCourse.Name = "cmbCourse"
         cmbCourse.Size = New Size(76, 23)
         cmbCourse.TabIndex = 7
@@ -102,10 +102,10 @@ Partial Class Form50
         ' rdoMale
         ' 
         rdoMale.AutoSize = True
-        rdoMale.Font = New Font("Segoe UI Semibold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        rdoMale.Location = New Point(462, 213)
+        rdoMale.Font = New Font("Arial", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        rdoMale.Location = New Point(204, 255)
         rdoMale.Name = "rdoMale"
-        rdoMale.Size = New Size(73, 29)
+        rdoMale.Size = New Size(62, 23)
         rdoMale.TabIndex = 8
         rdoMale.TabStop = True
         rdoMale.Text = "Male"
@@ -114,17 +114,18 @@ Partial Class Form50
         ' chkAgree
         ' 
         chkAgree.AutoSize = True
-        chkAgree.Font = New Font("Segoe UI Semibold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        chkAgree.Location = New Point(462, 329)
+        chkAgree.Font = New Font("Arial", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        chkAgree.Location = New Point(204, 347)
         chkAgree.Name = "chkAgree"
-        chkAgree.Size = New Size(90, 29)
+        chkAgree.Size = New Size(79, 23)
         chkAgree.TabIndex = 9
         chkAgree.Text = "I agree"
         chkAgree.UseVisualStyleBackColor = True
         ' 
         ' DateTimePicker1
         ' 
-        DateTimePicker1.Location = New Point(462, 268)
+        DateTimePicker1.CalendarFont = New Font("Arial", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        DateTimePicker1.Location = New Point(204, 302)
         DateTimePicker1.Name = "DateTimePicker1"
         DateTimePicker1.Size = New Size(208, 23)
         DateTimePicker1.TabIndex = 10
@@ -133,7 +134,7 @@ Partial Class Form50
         ' 
         Label2.AutoSize = True
         Label2.Font = New Font("Arial", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label2.Location = New Point(338, 127)
+        Label2.Location = New Point(72, 171)
         Label2.Name = "Label2"
         Label2.Size = New Size(88, 18)
         Label2.TabIndex = 11
@@ -143,7 +144,7 @@ Partial Class Form50
         ' 
         Label3.AutoSize = True
         Label3.Font = New Font("Arial", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label3.Location = New Point(319, 171)
+        Label3.Location = New Point(72, 213)
         Label3.Name = "Label3"
         Label3.Size = New Size(107, 18)
         Label3.TabIndex = 12
@@ -153,7 +154,7 @@ Partial Class Form50
         ' 
         Label4.AutoSize = True
         Label4.Font = New Font("Arial", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label4.Location = New Point(366, 220)
+        Label4.Location = New Point(72, 257)
         Label4.Name = "Label4"
         Label4.Size = New Size(60, 18)
         Label4.TabIndex = 13
@@ -163,7 +164,7 @@ Partial Class Form50
         ' 
         Label5.AutoSize = True
         Label5.Font = New Font("Arial", 12F, FontStyle.Regular, GraphicsUnit.Point, CByte(0))
-        Label5.Location = New Point(355, 271)
+        Label5.Location = New Point(72, 302)
         Label5.Name = "Label5"
         Label5.Size = New Size(71, 18)
         Label5.TabIndex = 14
@@ -172,10 +173,10 @@ Partial Class Form50
         ' rdoFemale
         ' 
         rdoFemale.AutoSize = True
-        rdoFemale.Font = New Font("Segoe UI Semibold", 14.25F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
-        rdoFemale.Location = New Point(586, 213)
+        rdoFemale.Font = New Font("Arial", 12F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
+        rdoFemale.Location = New Point(296, 255)
         rdoFemale.Name = "rdoFemale"
-        rdoFemale.Size = New Size(92, 29)
+        rdoFemale.Size = New Size(82, 23)
         rdoFemale.TabIndex = 16
         rdoFemale.TabStop = True
         rdoFemale.Text = "Female"
@@ -183,7 +184,8 @@ Partial Class Form50
         ' 
         ' PictureBox1
         ' 
-        PictureBox1.Location = New Point(295, 54)
+        PictureBox1.BackColor = SystemColors.Control
+        PictureBox1.Location = New Point(40, 71)
         PictureBox1.Name = "PictureBox1"
         PictureBox1.Size = New Size(512, 409)
         PictureBox1.TabIndex = 17
@@ -194,7 +196,7 @@ Partial Class Form50
         MenuStrip2.Items.AddRange(New ToolStripItem() {LaboratoryActivityToolStripMenuItem})
         MenuStrip2.Location = New Point(0, 0)
         MenuStrip2.Name = "MenuStrip2"
-        MenuStrip2.Size = New Size(1120, 24)
+        MenuStrip2.Size = New Size(589, 24)
         MenuStrip2.TabIndex = 19
         MenuStrip2.Text = "MenuStrip2"
         ' 
@@ -217,7 +219,7 @@ Partial Class Form50
         AutoScaleDimensions = New SizeF(7F, 15F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.FromArgb(CByte(245), CByte(247), CByte(250))
-        ClientSize = New Size(1120, 624)
+        ClientSize = New Size(589, 498)
         Controls.Add(Label1)
         Controls.Add(Label2)
         Controls.Add(txtName)

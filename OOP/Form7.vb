@@ -1,30 +1,28 @@
 ﻿Public Class Form7
-
-
-    Private Sub ComToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ComToolStripMenuItem.Click
+    Private Sub ComToolStripMenuItem_Click(sender As Object, e As EventArgs)
         Dim form8 As New Form8
         form8.Show()
-        Me.Hide()
+        Hide()
     End Sub
 
-    Private Sub ExploringTheIDEToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ExploringTheIDEToolStripMenuItem.Click
+    Private Sub ExploringTheIDEToolStripMenuItem_Click(sender As Object, e As EventArgs)
         Dim form9 As New Form9
         form9.Show()
-        Me.Hide()
+        Hide()
 
     End Sub
 
-    Private Sub ExploringTheIDEToolStripMenuItem1_Click(sender As Object, e As EventArgs) Handles ExploringTheIDEToolStripMenuItem1.Click
+    Private Sub ExploringTheIDEToolStripMenuItem1_Click(sender As Object, e As EventArgs)
         Dim form10 As New Form10
         form10.Show()
-        Me.Hide()
+        Hide()
 
     End Sub
 
-    Private Sub BackToHomeToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles BackToHomeToolStripMenuItem.Click
+    Private Sub BackToHomeToolStripMenuItem_Click(sender As Object, e As EventArgs)
         Dim form1 As New Form1
         form1.Show()
-        Me.Hide()
+        Hide()
 
     End Sub
 

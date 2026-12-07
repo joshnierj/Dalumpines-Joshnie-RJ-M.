@@ -87,21 +87,25 @@ Partial Class Form1
         WorkingWithNETFrameworkAndMDIToolStripMenuItem = New ToolStripMenuItem()
         NETFrameworkToolStripMenuItem = New ToolStripMenuItem()
         ComponentsOfNETFrameworkToolStripMenuItem = New ToolStripMenuItem()
+        ActivityToolStripMenuItem = New ToolStripMenuItem()
         WorkingWithNETFrameworkAndMDIToolStripMenuItem1 = New ToolStripMenuItem()
         PrintingAndNETFrameworkMethodToolStripMenuItem = New ToolStripMenuItem()
         OptionCompareToolStripMenuItem = New ToolStripMenuItem()
         DatabaseConnectionToolStripMenuItem = New ToolStripMenuItem()
         DatabaseToolStripMenuItem = New ToolStripMenuItem()
         StructuredQueryLanguageToolStripMenuItem = New ToolStripMenuItem()
+        ActivityToolStripMenuItem1 = New ToolStripMenuItem()
         DevelopingDataDrivenApplicationToolStripMenuItem = New ToolStripMenuItem()
         UsingBusinessObjectsToolStripMenuItem = New ToolStripMenuItem()
         DataSetsToolStripMenuItem = New ToolStripMenuItem()
         DataRowToolStripMenuItem = New ToolStripMenuItem()
         NullValueToolStripMenuItem = New ToolStripMenuItem()
+        ActivityToolStripMenuItem2 = New ToolStripMenuItem()
         DevelopingDataDrivenApplicationToolStripMenuItem1 = New ToolStripMenuItem()
         DataSetAddingUpdatingNavigatingToolStripMenuItem = New ToolStripMenuItem()
         UsingUpdatedRowSourceToMapValuesToADataSetToolStripMenuItem = New ToolStripMenuItem()
         DataAdapterToRetrieveAndUpdateDataToolStripMenuItem = New ToolStripMenuItem()
+        ActivtyToolStripMenuItem = New ToolStripMenuItem()
         PresentationToolStripMenuItem = New ToolStripMenuItem()
         PresentationToolStripMenuItem1 = New ToolStripMenuItem()
         FToolStripMenuItem = New ToolStripMenuItem()
@@ -110,7 +114,6 @@ Partial Class Form1
         Level2ToolStripMenuItem = New ToolStripMenuItem()
         Level3ToolStripMenuItem = New ToolStripMenuItem()
         DataDrivenToolStripMenuItem = New ToolStripMenuItem()
-        ExitToolStripMenuItem = New ToolStripMenuItem()
         HelpToolStripMenuItem = New ToolStripMenuItem()
         ExitToolStripMenuItem1 = New ToolStripMenuItem()
         SBIT2EToolStripMenuItem = New ToolStripMenuItem()
@@ -132,7 +135,7 @@ Partial Class Form1
         ' 
         ' LessonsToolStripMenuItem
         ' 
-        LessonsToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {Week1ToolStripMenuItem, Week2ToolStripMenuItem, GettingStartedWithMicrosoftVisualBasicNetToolStripMenuItem, PlanningApplicationAndDesigningInterfacesToolStripMenuItem, DataHandlingToolStripMenuItem, CodingVariableNamesConstantsAndCalculationsToolStripMenuItem, ArraysToolStripMenuItem, WorkingWithControlsAndPropertiesToolStripMenuItem, MidtermExaminationToolStripMenuItem, DebuggingAndTracingToolStripMenuItem, WorkingWithNETFrameworkAndMDIToolStripMenuItem, WorkingWithNETFrameworkAndMDIToolStripMenuItem1, DatabaseConnectionToolStripMenuItem, DevelopingDataDrivenApplicationToolStripMenuItem, DevelopingDataDrivenApplicationToolStripMenuItem1, PresentationToolStripMenuItem, PresentationToolStripMenuItem1, FToolStripMenuItem, AnimationToolStripMenuItem, DataDrivenToolStripMenuItem, ExitToolStripMenuItem})
+        LessonsToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {Week1ToolStripMenuItem, Week2ToolStripMenuItem, GettingStartedWithMicrosoftVisualBasicNetToolStripMenuItem, PlanningApplicationAndDesigningInterfacesToolStripMenuItem, DataHandlingToolStripMenuItem, CodingVariableNamesConstantsAndCalculationsToolStripMenuItem, ArraysToolStripMenuItem, WorkingWithControlsAndPropertiesToolStripMenuItem, MidtermExaminationToolStripMenuItem, DebuggingAndTracingToolStripMenuItem, WorkingWithNETFrameworkAndMDIToolStripMenuItem, WorkingWithNETFrameworkAndMDIToolStripMenuItem1, DatabaseConnectionToolStripMenuItem, DevelopingDataDrivenApplicationToolStripMenuItem, DevelopingDataDrivenApplicationToolStripMenuItem1, PresentationToolStripMenuItem, PresentationToolStripMenuItem1, FToolStripMenuItem, AnimationToolStripMenuItem, DataDrivenToolStripMenuItem})
         LessonsToolStripMenuItem.Font = New Font("Arial", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         LessonsToolStripMenuItem.ForeColor = SystemColors.ActiveCaptionText
         LessonsToolStripMenuItem.Name = "LessonsToolStripMenuItem"
@@ -519,7 +522,7 @@ Partial Class Form1
         ' 
         ' WorkingWithNETFrameworkAndMDIToolStripMenuItem
         ' 
-        WorkingWithNETFrameworkAndMDIToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {NETFrameworkToolStripMenuItem, ComponentsOfNETFrameworkToolStripMenuItem})
+        WorkingWithNETFrameworkAndMDIToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {NETFrameworkToolStripMenuItem, ComponentsOfNETFrameworkToolStripMenuItem, ActivityToolStripMenuItem})
         WorkingWithNETFrameworkAndMDIToolStripMenuItem.Font = New Font("Arial", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         WorkingWithNETFrameworkAndMDIToolStripMenuItem.Name = "WorkingWithNETFrameworkAndMDIToolStripMenuItem"
         WorkingWithNETFrameworkAndMDIToolStripMenuItem.Size = New Size(373, 22)
@@ -536,6 +539,12 @@ Partial Class Form1
         ComponentsOfNETFrameworkToolStripMenuItem.Name = "ComponentsOfNETFrameworkToolStripMenuItem"
         ComponentsOfNETFrameworkToolStripMenuItem.Size = New Size(256, 22)
         ComponentsOfNETFrameworkToolStripMenuItem.Text = "Components of .NET Framework"
+        ' 
+        ' ActivityToolStripMenuItem
+        ' 
+        ActivityToolStripMenuItem.Name = "ActivityToolStripMenuItem"
+        ActivityToolStripMenuItem.Size = New Size(256, 22)
+        ActivityToolStripMenuItem.Text = "Activity"
         ' 
         ' WorkingWithNETFrameworkAndMDIToolStripMenuItem1
         ' 
@@ -559,7 +568,7 @@ Partial Class Form1
         ' 
         ' DatabaseConnectionToolStripMenuItem
         ' 
-        DatabaseConnectionToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {DatabaseToolStripMenuItem, StructuredQueryLanguageToolStripMenuItem})
+        DatabaseConnectionToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {DatabaseToolStripMenuItem, StructuredQueryLanguageToolStripMenuItem, ActivityToolStripMenuItem1})
         DatabaseConnectionToolStripMenuItem.Font = New Font("Arial", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         DatabaseConnectionToolStripMenuItem.Name = "DatabaseConnectionToolStripMenuItem"
         DatabaseConnectionToolStripMenuItem.Size = New Size(373, 22)
@@ -577,9 +586,15 @@ Partial Class Form1
         StructuredQueryLanguageToolStripMenuItem.Size = New Size(231, 22)
         StructuredQueryLanguageToolStripMenuItem.Text = "Structured Query Language"
         ' 
+        ' ActivityToolStripMenuItem1
+        ' 
+        ActivityToolStripMenuItem1.Name = "ActivityToolStripMenuItem1"
+        ActivityToolStripMenuItem1.Size = New Size(231, 22)
+        ActivityToolStripMenuItem1.Text = "Activity"
+        ' 
         ' DevelopingDataDrivenApplicationToolStripMenuItem
         ' 
-        DevelopingDataDrivenApplicationToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {UsingBusinessObjectsToolStripMenuItem, DataSetsToolStripMenuItem, DataRowToolStripMenuItem, NullValueToolStripMenuItem})
+        DevelopingDataDrivenApplicationToolStripMenuItem.DropDownItems.AddRange(New ToolStripItem() {UsingBusinessObjectsToolStripMenuItem, DataSetsToolStripMenuItem, DataRowToolStripMenuItem, NullValueToolStripMenuItem, ActivityToolStripMenuItem2})
         DevelopingDataDrivenApplicationToolStripMenuItem.Font = New Font("Arial", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         DevelopingDataDrivenApplicationToolStripMenuItem.Name = "DevelopingDataDrivenApplicationToolStripMenuItem"
         DevelopingDataDrivenApplicationToolStripMenuItem.Size = New Size(373, 22)
@@ -609,9 +624,15 @@ Partial Class Form1
         NullValueToolStripMenuItem.Size = New Size(209, 22)
         NullValueToolStripMenuItem.Text = "Null Value"
         ' 
+        ' ActivityToolStripMenuItem2
+        ' 
+        ActivityToolStripMenuItem2.Name = "ActivityToolStripMenuItem2"
+        ActivityToolStripMenuItem2.Size = New Size(209, 22)
+        ActivityToolStripMenuItem2.Text = "Activity"
+        ' 
         ' DevelopingDataDrivenApplicationToolStripMenuItem1
         ' 
-        DevelopingDataDrivenApplicationToolStripMenuItem1.DropDownItems.AddRange(New ToolStripItem() {DataSetAddingUpdatingNavigatingToolStripMenuItem, UsingUpdatedRowSourceToMapValuesToADataSetToolStripMenuItem, DataAdapterToRetrieveAndUpdateDataToolStripMenuItem})
+        DevelopingDataDrivenApplicationToolStripMenuItem1.DropDownItems.AddRange(New ToolStripItem() {DataSetAddingUpdatingNavigatingToolStripMenuItem, UsingUpdatedRowSourceToMapValuesToADataSetToolStripMenuItem, DataAdapterToRetrieveAndUpdateDataToolStripMenuItem, ActivtyToolStripMenuItem})
         DevelopingDataDrivenApplicationToolStripMenuItem1.Font = New Font("Arial", 9F, FontStyle.Bold, GraphicsUnit.Point, CByte(0))
         DevelopingDataDrivenApplicationToolStripMenuItem1.Name = "DevelopingDataDrivenApplicationToolStripMenuItem1"
         DevelopingDataDrivenApplicationToolStripMenuItem1.Size = New Size(373, 22)
@@ -634,6 +655,12 @@ Partial Class Form1
         DataAdapterToRetrieveAndUpdateDataToolStripMenuItem.Name = "DataAdapterToRetrieveAndUpdateDataToolStripMenuItem"
         DataAdapterToRetrieveAndUpdateDataToolStripMenuItem.Size = New Size(376, 22)
         DataAdapterToRetrieveAndUpdateDataToolStripMenuItem.Text = "DataAdapter to Retrieve and Update Data "
+        ' 
+        ' ActivtyToolStripMenuItem
+        ' 
+        ActivtyToolStripMenuItem.Name = "ActivtyToolStripMenuItem"
+        ActivtyToolStripMenuItem.Size = New Size(376, 22)
+        ActivtyToolStripMenuItem.Text = "Activity"
         ' 
         ' PresentationToolStripMenuItem
         ' 
@@ -688,12 +715,6 @@ Partial Class Form1
         DataDrivenToolStripMenuItem.Name = "DataDrivenToolStripMenuItem"
         DataDrivenToolStripMenuItem.Size = New Size(373, 22)
         DataDrivenToolStripMenuItem.Text = "20.Data Driven"
-        ' 
-        ' ExitToolStripMenuItem
-        ' 
-        ExitToolStripMenuItem.Name = "ExitToolStripMenuItem"
-        ExitToolStripMenuItem.Size = New Size(373, 22)
-        ExitToolStripMenuItem.Text = "21.Exit"
         ' 
         ' HelpToolStripMenuItem
         ' 
@@ -786,7 +807,6 @@ Partial Class Form1
     Friend WithEvents FToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents AnimationToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents DataDrivenToolStripMenuItem As ToolStripMenuItem
-    Friend WithEvents ExitToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents Label1 As Label
     Friend WithEvents ComputerProgrammingToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents ComputerProgrammingContToolStripMenuItem As ToolStripMenuItem
@@ -855,5 +875,9 @@ Partial Class Form1
     Friend WithEvents DataAdapterToRetrieveAndUpdateDataToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents Level2ToolStripMenuItem As ToolStripMenuItem
     Friend WithEvents Level3ToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents ActivityToolStripMenuItem As ToolStripMenuItem
+    Friend WithEvents ActivityToolStripMenuItem1 As ToolStripMenuItem
+    Friend WithEvents ActivityToolStripMenuItem2 As ToolStripMenuItem
+    Friend WithEvents ActivtyToolStripMenuItem As ToolStripMenuItem
 
 End Class

@@ -1,29 +1,4 @@
 ﻿Public Class Form4
-    Private Sub ClassesAndObjectsToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ClassesAndObjectsToolStripMenuItem.Click
-        Dim form2 As New Form2
-        form2.Show()
-        Me.Hide()
-    End Sub
-
-    Private Sub EncapsulationToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles EncapsulationToolStripMenuItem.Click
-        Dim form3 As New Form3
-        form3.Show()
-        Me.Hide()
-    End Sub
-
-    Private Sub BackToHomeToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles BackToHomeToolStripMenuItem.Click
-        Dim form1 As New Form1
-        form1.Show()
-        Me.Hide()
-    End Sub
-
-    Private Sub PolymorphismToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles PolymorphismToolStripMenuItem.Click
-        Dim form5 As New Form5
-        form5.Show()
-        Me.Hide()
-    End Sub
-
-
     Private Sub Form1_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Me.ActiveControl = Nothing
     End Sub
@@ -67,13 +42,39 @@
 
     End Sub
 
-        Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
+    Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
 
         Dim animal As Animal = New Goat()
         Label3.Text = animal.Sound()
 
     End Sub
 
+    Private Sub ClassesAndObjectsToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ClassesAndObjectsToolStripMenuItem.Click
+        Dim form2 As New Form2
+        form2.Show()
+        Me.Hide()
 
+    End Sub
+
+    Private Sub EncapsulationToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles EncapsulationToolStripMenuItem.Click
+        Dim form3 As New Form3
+        form3.Show()
+        Me.Hide()
+
+    End Sub
+
+    Private Sub PolymorphismToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles PolymorphismToolStripMenuItem.Click
+        Dim form5 As New Form5
+        form5.Show()
+        Me.Hide()
+
+    End Sub
+
+    Private Sub ReturnToHomeToolStripMenuItem_Click(sender As Object, e As EventArgs) Handles ReturnToHomeToolStripMenuItem.Click
+        Dim form1 As New Form1
+        form1.Show()
+        Me.Hide()
+
+    End Sub
 End Class
 
