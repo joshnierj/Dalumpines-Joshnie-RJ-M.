@@ -1,7 +1,7 @@
 ﻿Imports MySql.Data.MySqlClient
 
 Public Class Form79
-    Dim conn As New MySqlConnection("server=localhost;userid=root;password=;database=qcu")
+    Dim conn As New MySqlConnection("server=localhost;userid=root;password=;database=oop")
 
     Private Sub btnDisplay_Click(sender As Object, e As EventArgs) Handles btnDisplay.Click
 

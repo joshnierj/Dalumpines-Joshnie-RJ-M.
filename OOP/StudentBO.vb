@@ -3,8 +3,8 @@ Imports System.Data
 
     Public Class StudentBO
 
-        Private connectionString As String =
-        "server=localhost;userid=root;password=;database=qcu;"
+    Private connectionString As String =
+        "server=localhost;userid=root;password=;database=oop;"
 
     Public Function DisplayStudents() As DataTable
 

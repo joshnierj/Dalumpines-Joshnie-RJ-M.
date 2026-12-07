@@ -3,7 +3,7 @@
 Public Class Form80
 
     Dim connString As String =
-    "server=localhost;userid=root;password=;database=qcu"
+    "server=localhost;userid=root;password=;database=oop"
 
     Private Sub btnDisplay_Click(sender As Object, e As EventArgs) Handles btnDisplay.Click
 
